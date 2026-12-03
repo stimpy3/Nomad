@@ -12,6 +12,19 @@ Date: 3 December 2026
 - I can make a house to protect myself when my health is low.
 - I need to keep track of food, because running out takes away my health.
 
+## My night strategy
+
+The day and night cycle is short, so:
+
+1. Find wood fast.
+2. Find a patch of stone, burrow inside and hide at night so monsters can't get me.
+3. Sleep there.
+4. Wake up when there are fewer monsters and get back to work.
+
+After learning this I reported reaching 14 achievements within 2 more games.
+
+What I was bad at: I realised I had no food and water while I was sealed in. Fill up on both before hiding, and try to seal in next to water.
+
 ## My scores
 
 From 9 finished games played with `--wait True` (the game waits for a key press). An unfinished tenth game is left out.

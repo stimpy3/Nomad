@@ -184,6 +184,87 @@ These settings were chosen once and not tuned.
 | Saved models (not uploaded to GitHub) | `results/<run>/model.zip` and `checkpoints/` |
 | Report of strengths and weaknesses | `results/<run>/report.md` |
 
+## Watching PPO play (`watch_ppo.py`, 5 games)
+
+| Game | Achievements | Steps | Likely reason it ended |
+|---|---|---|---|
+| 1 | 11 | 155 | Zombie close |
+| 2 | 7 | 291 | No food, zombie close |
+| 3 | 9 | 185 | Zombie close |
+| 4 | 3 | 177 | Zombie close |
+| 5 | 12 | 219 | Zombie close |
+
+Average: 8.4 achievements, about 205 steps.
+
+### PPO's visible mistakes (Sohan's observations), with likely causes and tips to try
+
+The causes are explanations that fit the reward and network design; they have not been tested.
+
+| Observed | Likely cause | Tip to try |
+|---|---|---|
+| Sleeps at random times, does not sleep at night | No reward for sleeping at the right time; `wake_up` pays only once per game | At night: eat, drink, shelter, then sleep |
+| Plants saplings as soon as it spawns, then forgets them | Collecting and planting are quick +1 rewards; no memory of the plant | Plant only in a protected place you can return to |
+| Makes a second table 2-3 blocks from the first | No penalty for waste; no memory of the table; buttons are picked by chance | If a table is close, use it |
+| Makes a furnace, then goes back to collecting wood | No plan for what the furnace is for | After a furnace, work toward iron tools |
+| Ignores zombies until close, takes hits before fighting | Danger costs reward only once hit | Deal with or avoid zombies early |
+| Weak against mobs | Reacts late | Make a sword first; wall in when health is low |
+| Struggles or repeats useless presses when no tree is in view, or on stone and bare grass | No memory and no reward for exploring; no penalty for useless presses | Explore in one direction until something useful appears |
+| Gets stuck on a stone patch | Without a pickaxe stone blocks the way; no memory of dead ends | Go around, or make a pickaxe first |
+
+### Zombie "breathing room" quirk
+
+Sohan saw that game 2 lasted longest (291 steps, but only 7 achievements) because zombies got stuck and the agent stood still.
+
+Checked in Crafter's code: a zombie has no path finding. It steps straight toward the player. If the player is in a straight line behind a single block, the zombie mostly stands there; it only gets free when it makes an occasional random move or the player moves.
+
+Decision to consider: do not teach this as a tip or reward it. It only works because of this game's simple zombie movement and would not carry over to a second environment. Record it when it explains a long survival. Normal shelter-building is a more general skill.
+
+## How the pieces of Nomad fit together
+
+### Components and their jobs
+
+| Component | What information it receives | What it does |
+|---|---|---|
+| Game / environment | Actions from Nomad | Shows the game, carries out actions and gives rewards |
+| Observation | Current game screen | Provides the picture Nomad needs to understand |
+| CNN | Picture pixels | Extracts useful visual patterns and turns them into numbers (features) |
+| Actor | The CNN's features | Calculates probabilities for the possible actions, such as move left, move right, do or sleep |
+| Critic | The CNN's features | Estimates how much future reward Nomad can expect from here |
+| PPO | Actions, rewards, the Critic's estimates and the Actor's probabilities | Works out how good or bad the actions were and how the network's weights should change |
+| Optimizer (Adam, the Stable-Baselines3 default) | Gradients calculated during training | Actually changes the network's weights |
+
+### What PPO does
+
+| PPO's job | What it does |
+|---|---|
+| Collect experience | Stores pictures, actions taken, rewards received and the Critic's predictions |
+| Calculate return | Adds up the discounted future reward; sooner rewards count more |
+| Calculate advantage | Compares what happened with what the Critic expected: better or worse? |
+| Update Actor | Encourages actions that did better than expected and discourages those that did worse |
+| Update Critic | Improves its prediction of future reward |
+| Update CNN | Improves the visual features that help the Actor and Critic |
+| Clipping | Stops the policy changing too much in one update |
+
+### How everything connects
+
+1. The game gives a picture.
+2. The CNN extracts visual features.
+3. The Actor gives action probabilities and an action is chosen. The Critic estimates the expected future reward.
+4. The game carries out the action and returns the next picture and a reward.
+5. PPO calculates returns, advantages and losses.
+6. The optimizer updates the weights, so the CNN, Actor and Critic improve.
+7. This repeats across many game experiences.
+
+### The distinction to remember
+
+- CNN: what visual information can I extract?
+- Actor: what action should I take?
+- Critic: how much future reward do I expect?
+- PPO: how should I learn from my experience?
+- Optimizer: actually change the weights.
+
+When playing after training, Nomad mainly needs the CNN and the Actor. PPO and the Critic are needed for training.
+
 ## Not done yet
 
 - Repeat PPO with other seeds to see how much the score varies
