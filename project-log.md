@@ -288,6 +288,64 @@ Plain PPO against Recurrent PPO (`sb3-contrib` 2.9.2): CNN -> LSTM (256, shared)
 
 The same model scored 10.30% in its first 100 test games. So test scores move by more than a point from chance alone, and small differences between methods mean little.
 
+## How memory (LSTM) works
+
+A normal CNN does not remember earlier pictures. An LSTM gives the network a way to carry information forward.
+
+### How it might help Nomad (not yet tested)
+
+| Problem | Possible help |
+|---|---|
+| Forgotten saplings | Remember something seen earlier |
+| Double tables | Remember that it already built a table |
+| Getting stuck | Remember recent observations and perhaps recognise that it keeps repeating something unsuccessful |
+
+To remember its own actions, the LSTM has to infer them from the pictures: our setup feeds it only picture features, not the previous button or reward.
+
+### The three gates
+
+| Gate | What it decides | Illustration |
+|---|---|---|
+| Forget gate | What old information to discard | Forget an old location that is no longer useful |
+| Input gate | What new information to store | Remember that a sapling was seen nearby |
+| Output gate | What from memory to use now | Use the sapling information when deciding where to move |
+
+The illustrations are simplified. The gates work on numbers, not named things.
+
+### Flow
+
+Picture 1 -> CNN extracts features -> LSTM updates memory
+Picture 2 -> CNN extracts new features -> LSTM combines them with old memory -> Actor and Critic decide using current and remembered information
+
+### How it learns what to remember
+
+Nobody tells it what to remember.
+
+1. At the start the LSTM has no useful memory behaviour.
+2. It processes sequences of game observations.
+3. PPO judges the resulting actions using rewards and advantages.
+4. Backpropagation and the optimizer update the LSTM's weights too.
+
+### Weights and temporary memory are different
+
+| Thing | Purpose | Lifetime |
+|---|---|---|
+| Weights | Learned: how to remember, forget and use information | Saved in the model file |
+| Cell state (C) | Longer-running memory across game steps | Temporary, empty at the start of each game |
+| Hidden state (H) | The currently useful information, passed to the next layer and the next step | Temporary, empty at the start of each game |
+
+### Nomad's parts
+
+| Part | What it is |
+|---|---|
+| CNN | Neural network layers that process the picture and extract visual features |
+| LSTM (memory version) | Neural network layer that carries information across steps |
+| Actor | Has its own learned weights and outputs action probabilities. In our code it is one output layer on top of the shared CNN (and LSTM) |
+| Critic | Has its own learned weights and predicts expected future reward. Also one output layer on the same shared base |
+| PPO | The training algorithm: defines the objective used to update all of these weights through backpropagation and an optimizer |
+
+The Actor and Critic are not predefined rules. They learn by adjusting their weights during training.
+
 ## Not done yet
 
 - Repeat PPO with other seeds to see how much the score varies
