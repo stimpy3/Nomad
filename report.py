@@ -41,11 +41,13 @@ def main():
     train = [g for g in load(run / "train_games.jsonl") if g["train_step"] <= 1_000_000]
     test = load(run / "eval_games.jsonl")
     tenth = max(1, len(train) // 10)
-    columns = {
-        "First 10% of training": summarise(train[:tenth]),
-        "Last 10% of training": summarise(train[-tenth:]),
-        "All training games": summarise(train),
-    }
+    columns = {}
+    if train:
+        columns = {
+            "First 10% of training": summarise(train[:tenth]),
+            "Last 10% of training": summarise(train[-tenth:]),
+            "All training games": summarise(train),
+        }
     if test:
         columns["Test after training"] = summarise(test)
 
@@ -63,7 +65,7 @@ def main():
     for name in NAMES:
         lines.append(f"| {name} | " + " | ".join(f"{c['rates'][name]:.1f}" for c in columns.values()) + " |")
 
-    final = columns.get("Test after training", columns["Last 10% of training"])
+    final = columns.get("Test after training") or columns["Last 10% of training"]
     good = [n for n in NAMES if final["rates"][n] >= 50]
     weak = [n for n in NAMES if 0 < final["rates"][n] < 50]
     never = [n for n in NAMES if final["rates"][n] == 0]
@@ -76,6 +78,18 @@ def main():
               "| Reason | Share of games (%) |", "|---|---|"]
     for reason, count in final["endings"].most_common():
         lines.append(f"| {reason} | {100 * count / final['games']:.1f} |")
+
+    if test and "habits" in test[0]:
+        total = Counter()
+        for g in test:
+            total.update(g["habits"])
+        night = max(1, total["night_steps"])
+        lines += ["", "## Habits in test games", "", "| Habit | Value |", "|---|---|",
+                  f"| Tables placed per game | {total['tables_placed'] / len(test):.2f} |",
+                  f"| Extra tables (one already within 3 tiles) per game | {total['extra_tables'] / len(test):.2f} |",
+                  f"| Saplings planted per game | {total['saplings_placed'] / len(test):.2f} |",
+                  f"| Share of night spent asleep (%) | {100 * total['night_sleep_steps'] / night:.1f} |",
+                  f"| Daytime steps asleep per game | {total['day_sleep_steps'] / len(test):.1f} |"]
 
     (run / "report.md").write_text("\n".join(lines) + "\n", encoding="utf-8")
     print("\n".join(lines))

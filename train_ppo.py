@@ -2,6 +2,8 @@
 
 Short test:  .\\.venv\\Scripts\\python.exe train_ppo.py --name test --steps 50000 --eval-games 10
 Full run:    .\\.venv\\Scripts\\python.exe train_ppo.py --name ppo_1m --steps 1000000
+With memory: add  --memory   (Recurrent PPO: CNN -> LSTM -> actor and critic)
+Test only:   --name <new> --eval-only <model.zip>
 Continue:    add  --resume results/ppo_1m/checkpoints/<file>.zip
 """
 
@@ -10,7 +12,9 @@ import json
 import time
 from pathlib import Path
 
+import numpy as np
 import torch
+from sb3_contrib import RecurrentPPO
 from stable_baselines3 import PPO
 from stable_baselines3.common.callbacks import BaseCallback, CallbackList, CheckpointCallback
 from stable_baselines3.common.logger import configure
@@ -30,6 +34,10 @@ SETTINGS = dict(
     clip_range=0.2,     # the "proximal" limit
     ent_coef=0.01,      # small bonus for staying curious
 )
+
+
+# The memory version: one LSTM shared by the actor and the critic.
+MEMORY = dict(lstm_hidden_size=256, shared_lstm=True, enable_critic_lstm=False)
 
 
 class RecordGames(BaseCallback):
@@ -60,8 +68,11 @@ def evaluate(model, games, path):
         for number in range(games):
             obs, _ = env.reset()
             done = False
+            memory, new_game = None, np.ones(1, dtype=bool)  # memory starts empty
             while not done:
-                action, _ = model.predict(obs.copy(), deterministic=False)
+                action, memory = model.predict(
+                    obs.copy(), state=memory, episode_start=new_game, deterministic=False)
+                new_game = np.zeros(1, dtype=bool)
                 obs, _, dead, timeout, info = env.step(action)
                 done = dead or timeout
             f.write(json.dumps(info["game"]) + "\n")
@@ -78,10 +89,18 @@ def main():
     parser.add_argument("--seed", type=int, default=0)
     parser.add_argument("--eval-games", type=int, default=100)
     parser.add_argument("--resume")
+    parser.add_argument("--memory", action="store_true")
+    parser.add_argument("--eval-only")
     args = parser.parse_args()
+    algorithm = RecurrentPPO if args.memory else PPO
+    policy = "CnnLstmPolicy" if args.memory else "CnnPolicy"
 
     out = Path("results") / args.name
     out.mkdir(parents=True, exist_ok=True)
+    if args.eval_only:
+        evaluate(algorithm.load(args.eval_only, device="cpu"), args.eval_games,
+                 out / "eval_games.jsonl")
+        return
     if (out / "train_games.jsonl").exists() and not args.resume:
         raise SystemExit(f"{out} already has a run. Pick another --name.")
 
@@ -90,17 +109,19 @@ def main():
     device = "cuda" if torch.cuda.is_available() else "cpu"
 
     if args.resume:
-        model = PPO.load(args.resume, env=env, device=device)
+        model = algorithm.load(args.resume, env=env, device=device)
         remaining = max(0, args.steps - model.num_timesteps)
     else:
-        model = PPO("CnnPolicy", env, seed=args.seed, device=device, **SETTINGS)
+        model = algorithm(policy, env, seed=args.seed, device=device,
+                          policy_kwargs=MEMORY if args.memory else None, **SETTINGS)
         remaining = args.steps
     model.set_logger(configure(str(out), ["stdout", "csv"]))
 
     (out / "network.txt").write_text(str(model.policy), encoding="utf-8")
     config = {
         "steps": args.steps, "games_in_parallel": args.envs, "seed": args.seed,
-        "device": device, "policy": "CnnPolicy", "settings": SETTINGS,
+        "device": device, "policy": policy, "settings": SETTINGS,
+        "memory": MEMORY if args.memory else None,
         "network_parameters": sum(p.numel() for p in model.policy.parameters()),
     }
     (out / "config.json").write_text(json.dumps(config, indent=2), encoding="utf-8")

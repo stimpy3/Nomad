@@ -265,6 +265,29 @@ Decision to consider: do not teach this as a tip or reward it. It only works bec
 
 When playing after training, Nomad mainly needs the CNN and the Actor. PPO and the Critic are needed for training.
 
+## Experiment 2: does memory help? (set up 3 December 2026, not run yet)
+
+Plain PPO against Recurrent PPO (`sb3-contrib` 2.9.2): CNN -> LSTM (256, shared) -> actor and critic. Same game, reward, 1 million steps and training settings. The network design is the only intended change (the LSTM also changes the network size).
+
+- Run on Kaggle with `kaggle/nomad_memory.ipynb` (built by `kaggle/make_notebook.py`).
+- Today: memory, seed 0. Then repeat: seeds 1 and 2, both methods. Plain seed 0 should be rerun on Kaggle too, so every run uses the same machine.
+- Compare mean and spread across seeds, not a single run.
+- Local test of the memory version: it runs, at about 112 steps per second (too short to judge the agent).
+
+### Plain PPO baseline habits (saved laptop model, 100 new test games, `results/ppo_1m_habits`)
+
+| Habit | Value |
+|---|---|
+| Tables placed per game | 2.33 |
+| Extra tables (one already within 3 tiles) per game | 0.46 |
+| Saplings planted per game | 2.03 |
+| Share of night spent asleep (%) | 0.4 (night means daylight below 0.5) |
+| Daytime steps asleep per game | 14.6 |
+| Average reward / achievements / steps | 7.24 / 8.15 / 208 |
+| Crafter score over these 100 games (%) | 11.96 |
+
+The same model scored 10.30% in its first 100 test games. So test scores move by more than a point from chance alone, and small differences between methods mean little.
+
 ## Not done yet
 
 - Repeat PPO with other seeds to see how much the score varies

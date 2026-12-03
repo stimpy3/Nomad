@@ -1,0 +1,26 @@
+{
+  "steps": 30000,
+  "games_in_parallel": 8,
+  "seed": 0,
+  "device": "cuda",
+  "policy": "CnnLstmPolicy",
+  "settings": {
+    "learning_rate": 0.0003,
+    "n_steps": 2048,
+    "batch_size": 512,
+    "n_epochs": 4,
+    "gamma": 0.99,
+    "gae_lambda": 0.95,
+    "clip_range": 0.2,
+    "ent_coef": 0.01
+  },
+  "memory": {
+    "lstm_hidden_size": 256,
+    "shared_lstm": true,
+    "enable_critic_lstm": false
+  },
+  "network_parameters": 1393842,
+  "steps_done": 32768,
+  "training_minutes": 4.9,
+  "steps_per_second": 111.7
+}
