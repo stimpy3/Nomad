@@ -1,0 +1,10 @@
+{"reward": 1.1, "steps": 169, "achievements": ["collect_wood", "wake_up"], "died": true, "ending": ["zombie close"]}
+{"reward": 1.1, "steps": 354, "achievements": ["collect_drink", "wake_up"], "died": true, "ending": ["no food"]}
+{"reward": 2.1, "steps": 164, "achievements": ["collect_drink", "collect_wood", "wake_up"], "died": true, "ending": ["zombie close", "was asleep"]}
+{"reward": 1.1, "steps": 182, "achievements": ["collect_drink", "wake_up"], "died": true, "ending": ["zombie close", "was asleep"]}
+{"reward": 1.1, "steps": 140, "achievements": ["collect_wood", "wake_up"], "died": true, "ending": ["zombie close", "was asleep"]}
+{"reward": -0.9, "steps": 37, "achievements": [], "died": true, "ending": ["zombie close", "was asleep"]}
+{"reward": 0.1, "steps": 214, "achievements": ["wake_up"], "died": true, "ending": ["no water", "zombie close"]}
+{"reward": 1.1, "steps": 119, "achievements": ["collect_drink", "wake_up"], "died": true, "ending": ["unclear"]}
+{"reward": 4.1, "steps": 151, "achievements": ["collect_sapling", "collect_wood", "place_plant", "place_table", "wake_up"], "died": true, "ending": ["zombie close"]}
+{"reward": 3.1, "steps": 244, "achievements": ["collect_wood", "make_wood_sword", "place_table", "wake_up"], "died": true, "ending": ["no water", "zombie close"]}

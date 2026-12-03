@@ -1,2 +1,4 @@
 .venv/
 __pycache__/
+# trained models are large
+results/**/*.zip

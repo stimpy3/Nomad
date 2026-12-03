@@ -1,0 +1,32 @@
+{
+  "games": 100,
+  "seed": 0,
+  "total_steps": 17404,
+  "average_reward": 1.6699999999999995,
+  "average_steps_survived": 174.04,
+  "crafter_score": 1.6289516389951975,
+  "success_rates_percent": {
+    "collect_coal": 0.0,
+    "collect_diamond": 0.0,
+    "collect_drink": 6.0,
+    "collect_iron": 0.0,
+    "collect_sapling": 56.00000000000001,
+    "collect_stone": 0.0,
+    "collect_wood": 36.0,
+    "defeat_skeleton": 0.0,
+    "defeat_zombie": 0.0,
+    "eat_cow": 0.0,
+    "eat_plant": 0.0,
+    "make_iron_pickaxe": 0.0,
+    "make_iron_sword": 0.0,
+    "make_stone_pickaxe": 0.0,
+    "make_stone_sword": 0.0,
+    "make_wood_pickaxe": 1.0,
+    "make_wood_sword": 0.0,
+    "place_furnace": 0.0,
+    "place_plant": 53.0,
+    "place_stone": 0.0,
+    "place_table": 10.0,
+    "wake_up": 97.0
+  }
+}

@@ -1,0 +1,380 @@
+{"train_step": 1144, "reward": 0.1, "steps": 143, "achievements": ["wake_up"], "died": true, "ending": ["zombie close"]}
+{"train_step": 1176, "reward": 0.1, "steps": 147, "achievements": ["wake_up"], "died": true, "ending": ["zombie close", "was asleep"]}
+{"train_step": 1200, "reward": 2.1, "steps": 150, "achievements": ["collect_sapling", "place_plant", "wake_up"], "died": true, "ending": ["zombie close", "was asleep"]}
+{"train_step": 1504, "reward": 0.1, "steps": 188, "achievements": ["wake_up"], "died": true, "ending": ["zombie close"]}
+{"train_step": 1520, "reward": 2.1, "steps": 190, "achievements": ["collect_sapling", "place_plant", "wake_up"], "died": true, "ending": ["zombie close", "was asleep"]}
+{"train_step": 1544, "reward": 2.1, "steps": 193, "achievements": ["collect_sapling", "collect_wood", "place_plant", "wake_up"], "died": true, "ending": ["zombie close"]}
+{"train_step": 1560, "reward": 3.1, "steps": 195, "achievements": ["collect_sapling", "collect_wood", "place_plant", "wake_up"], "died": true, "ending": ["zombie close", "was asleep"]}
+{"train_step": 1960, "reward": 4.1, "steps": 245, "achievements": ["collect_drink", "collect_sapling", "collect_wood", "place_plant", "wake_up"], "died": true, "ending": ["zombie close"]}
+{"train_step": 2320, "reward": 1.1, "steps": 147, "achievements": ["collect_drink", "wake_up"], "died": true, "ending": ["zombie close"]}
+{"train_step": 2552, "reward": 0.1, "steps": 172, "achievements": ["wake_up"], "died": true, "ending": ["zombie close", "skeleton close"]}
+{"train_step": 2744, "reward": 2.1, "steps": 193, "achievements": ["collect_sapling", "place_plant", "wake_up"], "died": true, "ending": ["zombie close", "skeleton close", "arrow close", "was asleep"]}
+{"train_step": 2976, "reward": 1.1, "steps": 179, "achievements": ["collect_sapling", "wake_up"], "died": true, "ending": ["unclear"]}
+{"train_step": 3040, "reward": 4.1, "steps": 190, "achievements": ["collect_sapling", "collect_wood", "place_plant", "place_table", "wake_up"], "died": true, "ending": ["zombie close"]}
+{"train_step": 3168, "reward": 0.1, "steps": 208, "achievements": ["wake_up"], "died": true, "ending": ["no water", "zombie close", "was asleep"]}
+{"train_step": 3176, "reward": 0.1, "steps": 202, "achievements": ["wake_up"], "died": true, "ending": ["zombie close", "was asleep"]}
+{"train_step": 3448, "reward": 2.1, "steps": 186, "achievements": ["collect_wood", "place_table", "wake_up"], "died": true, "ending": ["zombie close", "was asleep"]}
+{"train_step": 3504, "reward": 1.1, "steps": 148, "achievements": ["collect_wood", "wake_up"], "died": true, "ending": ["zombie close", "was asleep"]}
+{"train_step": 3784, "reward": 0.1, "steps": 154, "achievements": ["wake_up"], "died": true, "ending": ["zombie close"]}
+{"train_step": 4040, "reward": 1.1, "steps": 133, "achievements": ["collect_sapling", "wake_up"], "died": true, "ending": ["zombie close"]}
+{"train_step": 4200, "reward": 0.1, "steps": 128, "achievements": ["wake_up"], "died": true, "ending": ["zombie close", "arrow close"]}
+{"train_step": 4464, "reward": 0.1, "steps": 162, "achievements": ["wake_up"], "died": true, "ending": ["arrow close"]}
+{"train_step": 4544, "reward": 0.1, "steps": 130, "achievements": ["wake_up"], "died": true, "ending": ["zombie close"]}
+{"train_step": 4784, "reward": 2.1, "steps": 218, "achievements": ["collect_sapling", "place_plant", "wake_up"], "died": true, "ending": ["no water", "zombie close", "was asleep"]}
+{"train_step": 4992, "reward": 2.1, "steps": 193, "achievements": ["collect_sapling", "place_plant", "wake_up"], "died": true, "ending": ["zombie close", "was asleep"]}
+{"train_step": 5192, "reward": 0.1, "steps": 144, "achievements": ["wake_up"], "died": true, "ending": ["zombie close", "was asleep"]}
+{"train_step": 5256, "reward": -0.9, "steps": 89, "achievements": [], "died": true, "ending": ["arrow close"]}
+{"train_step": 5368, "reward": 2.1, "steps": 146, "achievements": ["collect_sapling", "place_plant", "wake_up"], "died": true, "ending": ["zombie close", "was asleep"]}
+{"train_step": 5480, "reward": 3.1, "steps": 212, "achievements": ["collect_drink", "collect_sapling", "place_plant", "wake_up"], "died": true, "ending": ["zombie close", "was asleep"]}
+{"train_step": 5728, "reward": 2.1, "steps": 373, "achievements": ["collect_sapling", "place_plant", "wake_up"], "died": true, "ending": ["no food", "no water"]}
+{"train_step": 5816, "reward": 0.1, "steps": 169, "achievements": ["wake_up"], "died": true, "ending": ["zombie close", "arrow close"]}
+{"train_step": 6184, "reward": 0.1, "steps": 149, "achievements": ["wake_up"], "died": true, "ending": ["zombie close", "was asleep"]}
+{"train_step": 6256, "reward": 0.1, "steps": 184, "achievements": ["wake_up"], "died": true, "ending": ["zombie close"]}
+{"train_step": 6424, "reward": 1.1, "steps": 154, "achievements": ["collect_sapling", "wake_up"], "died": true, "ending": ["zombie close", "was asleep"]}
+{"train_step": 6488, "reward": 0.1, "steps": 140, "achievements": ["wake_up"], "died": true, "ending": ["zombie close"]}
+{"train_step": 6608, "reward": 2.1, "steps": 169, "achievements": ["collect_sapling", "place_plant", "wake_up"], "died": true, "ending": ["zombie close", "was asleep"]}
+{"train_step": 6840, "reward": 2.1, "steps": 170, "achievements": ["collect_sapling", "place_plant", "wake_up"], "died": true, "ending": ["zombie close"]}
+{"train_step": 7128, "reward": 1.1, "steps": 164, "achievements": ["collect_sapling", "wake_up"], "died": true, "ending": ["zombie close", "was asleep"]}
+{"train_step": 7232, "reward": 2.1, "steps": 188, "achievements": ["collect_sapling", "place_plant", "wake_up"], "died": true, "ending": ["zombie close", "was asleep"]}
+{"train_step": 7504, "reward": 0.1, "steps": 156, "achievements": ["wake_up"], "died": true, "ending": ["zombie close", "was asleep"]}
+{"train_step": 7808, "reward": 4.1, "steps": 165, "achievements": ["collect_sapling", "collect_wood", "place_plant", "place_table", "wake_up"], "died": true, "ending": ["zombie close", "was asleep"]}
+{"train_step": 8032, "reward": 1.1, "steps": 149, "achievements": ["collect_sapling", "place_plant", "wake_up"], "died": true, "ending": ["zombie close"]}
+{"train_step": 8216, "reward": 2.1, "steps": 254, "achievements": ["collect_drink", "collect_wood", "wake_up"], "died": true, "ending": ["zombie close", "was asleep"]}
+{"train_step": 8320, "reward": 2.1, "steps": 149, "achievements": ["collect_sapling", "place_plant", "wake_up"], "died": true, "ending": ["zombie close", "was asleep"]}
+{"train_step": 8360, "reward": 2.1, "steps": 242, "achievements": ["collect_sapling", "place_plant", "wake_up"], "died": true, "ending": ["no water", "zombie close"]}
+{"train_step": 8496, "reward": 2.1, "steps": 236, "achievements": ["collect_sapling", "place_plant", "wake_up"], "died": true, "ending": ["no water", "skeleton close"]}
+{"train_step": 8728, "reward": 3.1, "steps": 187, "achievements": ["collect_drink", "collect_sapling", "place_plant", "wake_up"], "died": true, "ending": ["zombie close"]}
+{"train_step": 8744, "reward": 0.1, "steps": 117, "achievements": ["wake_up"], "died": true, "ending": ["arrow close"]}
+{"train_step": 9096, "reward": 2.1, "steps": 199, "achievements": ["collect_sapling", "place_plant", "wake_up"], "died": true, "ending": ["zombie close"]}
+{"train_step": 9424, "reward": 2.1, "steps": 174, "achievements": ["collect_sapling", "place_plant", "wake_up"], "died": true, "ending": ["zombie close"]}
+{"train_step": 9432, "reward": 0.1, "steps": 139, "achievements": ["wake_up"], "died": true, "ending": ["zombie close", "was asleep"]}
+{"train_step": 9568, "reward": -0.9, "steps": 134, "achievements": [], "died": true, "ending": ["zombie close"]}
+{"train_step": 9576, "reward": 2.1, "steps": 170, "achievements": ["collect_sapling", "place_plant", "wake_up"], "died": true, "ending": ["zombie close"]}
+{"train_step": 9864, "reward": 1.1, "steps": 142, "achievements": ["collect_wood", "wake_up"], "died": true, "ending": ["zombie close"]}
+{"train_step": 10232, "reward": 2.1, "steps": 186, "achievements": ["collect_sapling", "place_plant", "wake_up"], "died": true, "ending": ["zombie close"]}
+{"train_step": 10264, "reward": 1.1, "steps": 238, "achievements": ["collect_wood", "wake_up"], "died": true, "ending": ["no water", "zombie close"]}
+{"train_step": 10576, "reward": 1.1, "steps": 185, "achievements": ["collect_drink", "wake_up"], "died": true, "ending": ["zombie close"]}
+{"train_step": 10880, "reward": 0.1, "steps": 181, "achievements": ["wake_up"], "died": true, "ending": ["zombie close", "arrow close"]}
+{"train_step": 11072, "reward": 0.1, "steps": 105, "achievements": ["wake_up"], "died": true, "ending": ["skeleton close", "arrow close"]}
+{"train_step": 11080, "reward": 2.1, "steps": 189, "achievements": ["collect_drink", "collect_sapling", "wake_up"], "died": true, "ending": ["zombie close"]}
+{"train_step": 11432, "reward": 2.1, "steps": 251, "achievements": ["collect_wood", "place_table", "wake_up"], "died": true, "ending": ["no water", "zombie close"]}
+{"train_step": 11552, "reward": -0.9, "steps": 60, "achievements": [], "died": true, "ending": ["zombie close", "was asleep"]}
+{"train_step": 11576, "reward": 0.1, "steps": 214, "achievements": ["wake_up"], "died": true, "ending": ["no water", "zombie close", "was asleep"]}
+{"train_step": 11736, "reward": 0.1, "steps": 107, "achievements": ["collect_wood"], "died": true, "ending": ["was asleep"]}
+{"train_step": 11816, "reward": 0.1, "steps": 155, "achievements": ["wake_up"], "died": true, "ending": ["zombie close"]}
+{"train_step": 11832, "reward": 2.1, "steps": 196, "achievements": ["collect_sapling", "place_plant", "wake_up"], "died": true, "ending": ["zombie close"]}
+{"train_step": 12480, "reward": 1.1, "steps": 175, "achievements": ["collect_wood", "wake_up"], "died": true, "ending": ["unclear"]}
+{"train_step": 12720, "reward": 2.1, "steps": 393, "achievements": ["collect_sapling", "place_plant", "wake_up"], "died": true, "ending": ["no food", "no water"]}
+{"train_step": 12856, "reward": 3.1, "steps": 140, "achievements": ["collect_sapling", "collect_wood", "place_plant", "wake_up"], "died": true, "ending": ["skeleton close"]}
+{"train_step": 13056, "reward": 2.1, "steps": 188, "achievements": ["collect_sapling", "place_plant", "wake_up"], "died": true, "ending": ["zombie close", "was asleep"]}
+{"train_step": 13080, "reward": 2.1, "steps": 206, "achievements": ["collect_sapling", "place_plant", "wake_up"], "died": true, "ending": ["no water", "zombie close", "arrow close"]}
+{"train_step": 13280, "reward": 2.1, "steps": 183, "achievements": ["collect_sapling", "place_plant", "wake_up"], "died": true, "ending": ["zombie close", "was asleep"]}
+{"train_step": 13296, "reward": 2.1, "steps": 183, "achievements": ["collect_sapling", "place_plant", "wake_up"], "died": true, "ending": ["zombie close"]}
+{"train_step": 13352, "reward": 2.1, "steps": 222, "achievements": ["collect_sapling", "place_plant", "wake_up"], "died": true, "ending": ["no water", "zombie close", "was asleep"]}
+{"train_step": 13576, "reward": 2.1, "steps": 137, "achievements": ["collect_sapling", "place_plant", "wake_up"], "died": true, "ending": ["zombie close", "skeleton close"]}
+{"train_step": 13592, "reward": -0.9, "steps": 37, "achievements": [], "died": true, "ending": ["zombie close", "was asleep"]}
+{"train_step": 14048, "reward": 1.1, "steps": 166, "achievements": ["collect_wood", "wake_up"], "died": true, "ending": ["zombie close"]}
+{"train_step": 14072, "reward": -0.9, "steps": 60, "achievements": [], "died": true, "ending": ["unclear"]}
+{"train_step": 14472, "reward": 2.1, "steps": 202, "achievements": ["collect_sapling", "place_plant", "wake_up"], "died": true, "ending": ["zombie close"]}
+{"train_step": 14600, "reward": 2.1, "steps": 193, "achievements": ["collect_sapling", "place_plant", "wake_up"], "died": true, "ending": ["zombie close"]}
+{"train_step": 14664, "reward": 0.1, "steps": 173, "achievements": ["wake_up"], "died": true, "ending": ["zombie close"]}
+{"train_step": 14888, "reward": 1.1, "steps": 226, "achievements": ["collect_drink", "wake_up"], "died": true, "ending": ["zombie close"]}
+{"train_step": 15080, "reward": 1.1, "steps": 188, "achievements": ["collect_wood", "wake_up"], "died": true, "ending": ["zombie close"]}
+{"train_step": 15112, "reward": 1.1, "steps": 220, "achievements": ["collect_wood", "wake_up"], "died": true, "ending": ["no water", "zombie close"]}
+{"train_step": 15312, "reward": 2.1, "steps": 155, "achievements": ["collect_sapling", "place_plant", "wake_up"], "died": true, "ending": ["zombie close", "skeleton close"]}
+{"train_step": 15752, "reward": 2.1, "steps": 160, "achievements": ["collect_sapling", "place_plant", "wake_up"], "died": true, "ending": ["zombie close", "was asleep"]}
+{"train_step": 15864, "reward": 2.1, "steps": 227, "achievements": ["collect_wood", "place_table", "wake_up"], "died": true, "ending": ["no water", "zombie close"]}
+{"train_step": 15944, "reward": 2.1, "steps": 168, "achievements": ["collect_sapling", "place_plant", "wake_up"], "died": true, "ending": ["zombie close"]}
+{"train_step": 16120, "reward": 2.1, "steps": 154, "achievements": ["collect_sapling", "place_plant", "wake_up"], "died": true, "ending": ["zombie close"]}
+{"train_step": 16144, "reward": 3.1, "steps": 185, "achievements": ["collect_drink", "collect_sapling", "place_plant", "wake_up"], "died": true, "ending": ["zombie close"]}
+{"train_step": 16384, "reward": 2.1, "steps": 134, "achievements": ["collect_sapling", "place_plant", "wake_up"], "died": true, "ending": ["zombie close", "was asleep"]}
+{"train_step": 16560, "reward": 2.1, "steps": 77, "achievements": ["collect_sapling", "place_plant", "wake_up"], "died": true, "ending": ["unclear"]}
+{"train_step": 16592, "reward": 1.1, "steps": 185, "achievements": ["collect_wood", "wake_up"], "died": true, "ending": ["zombie close", "arrow close", "was asleep"]}
+{"train_step": 16632, "reward": 2.1, "steps": 194, "achievements": ["collect_sapling", "place_plant", "wake_up"], "died": true, "ending": ["zombie close"]}
+{"train_step": 16888, "reward": 2.1, "steps": 128, "achievements": ["collect_sapling", "place_plant", "wake_up"], "died": true, "ending": ["zombie close", "was asleep"]}
+{"train_step": 17296, "reward": 0.1, "steps": 88, "achievements": ["wake_up"], "died": true, "ending": ["unclear"]}
+{"train_step": 17336, "reward": 2.1, "steps": 152, "achievements": ["collect_sapling", "place_plant", "wake_up"], "died": true, "ending": ["zombie close"]}
+{"train_step": 17336, "reward": 2.1, "steps": 97, "achievements": ["collect_sapling", "place_plant", "wake_up"], "died": true, "ending": ["unclear"]}
+{"train_step": 17336, "reward": 0.1, "steps": 119, "achievements": ["wake_up"], "died": true, "ending": ["unclear"]}
+{"train_step": 17408, "reward": 2.1, "steps": 158, "achievements": ["collect_sapling", "place_plant", "wake_up"], "died": true, "ending": ["zombie close", "was asleep"]}
+{"train_step": 17712, "reward": 4.1, "steps": 245, "achievements": ["collect_sapling", "collect_wood", "place_plant", "place_table", "wake_up"], "died": true, "ending": ["no water", "zombie close", "was asleep"]}
+{"train_step": 18232, "reward": 3.1, "steps": 200, "achievements": ["collect_sapling", "collect_wood", "place_plant", "wake_up"], "died": true, "ending": ["zombie close"]}
+{"train_step": 18408, "reward": 2.1, "steps": 190, "achievements": ["collect_sapling", "place_plant", "wake_up"], "died": true, "ending": ["zombie close", "arrow close"]}
+{"train_step": 18456, "reward": 2.1, "steps": 145, "achievements": ["collect_sapling", "place_plant", "wake_up"], "died": true, "ending": ["zombie close", "was asleep"]}
+{"train_step": 18680, "reward": -0.9, "steps": 34, "achievements": [], "died": true, "ending": ["zombie close", "was asleep"]}
+{"train_step": 18696, "reward": 3.1, "steps": 161, "achievements": ["collect_sapling", "collect_wood", "place_plant", "wake_up"], "died": true, "ending": ["zombie close"]}
+{"train_step": 18720, "reward": 1.1, "steps": 173, "achievements": ["collect_wood", "wake_up"], "died": true, "ending": ["zombie close", "was asleep"]}
+{"train_step": 18808, "reward": 1.1, "steps": 184, "achievements": ["collect_wood", "wake_up"], "died": true, "ending": ["zombie close", "was asleep"]}
+{"train_step": 18872, "reward": 4.1, "steps": 192, "achievements": ["collect_drink", "collect_sapling", "collect_wood", "place_plant", "wake_up"], "died": true, "ending": ["zombie close", "was asleep"]}
+{"train_step": 18984, "reward": 0.1, "steps": 159, "achievements": ["wake_up"], "died": true, "ending": ["zombie close"]}
+{"train_step": 19352, "reward": -0.9, "steps": 140, "achievements": [], "died": true, "ending": ["zombie close"]}
+{"train_step": 19736, "reward": 0.1, "steps": 132, "achievements": ["wake_up"], "died": true, "ending": ["unclear"]}
+{"train_step": 19816, "reward": 1.1, "steps": 104, "achievements": ["collect_wood", "eat_cow"], "died": true, "ending": ["unclear"]}
+{"train_step": 19832, "reward": 2.1, "steps": 172, "achievements": ["collect_sapling", "place_plant", "wake_up"], "died": true, "ending": ["zombie close"]}
+{"train_step": 19880, "reward": 0.1, "steps": 134, "achievements": ["wake_up"], "died": true, "ending": ["zombie close"]}
+{"train_step": 19904, "reward": 3.1, "steps": 151, "achievements": ["collect_drink", "collect_sapling", "place_plant", "wake_up"], "died": true, "ending": ["unclear"]}
+{"train_step": 20048, "reward": 0.1, "steps": 147, "achievements": ["wake_up"], "died": true, "ending": ["zombie close", "was asleep"]}
+{"train_step": 20256, "reward": 0.1, "steps": 55, "achievements": ["wake_up"], "died": true, "ending": ["zombie close"]}
+{"train_step": 20272, "reward": 2.1, "steps": 194, "achievements": ["collect_sapling", "place_plant", "wake_up"], "died": true, "ending": ["zombie close"]}
+{"train_step": 20488, "reward": 0.1, "steps": 142, "achievements": ["wake_up"], "died": true, "ending": ["zombie close", "arrow close", "was asleep"]}
+{"train_step": 20944, "reward": 0.1, "steps": 151, "achievements": ["wake_up"], "died": true, "ending": ["unclear"]}
+{"train_step": 21104, "reward": 2.1, "steps": 153, "achievements": ["collect_sapling", "place_plant", "wake_up"], "died": true, "ending": ["unclear"]}
+{"train_step": 21288, "reward": -0.9, "steps": 43, "achievements": [], "died": true, "ending": ["zombie close"]}
+{"train_step": 21312, "reward": 0.1, "steps": 185, "achievements": ["wake_up"], "died": true, "ending": ["zombie close"]}
+{"train_step": 21408, "reward": 0.1, "steps": 142, "achievements": ["wake_up"], "died": true, "ending": ["zombie close"]}
+{"train_step": 21448, "reward": 2.1, "steps": 193, "achievements": ["collect_sapling", "place_plant", "wake_up"], "died": true, "ending": ["zombie close"]}
+{"train_step": 21480, "reward": 3.1, "steps": 153, "achievements": ["collect_drink", "collect_sapling", "place_plant", "wake_up"], "died": true, "ending": ["zombie close"]}
+{"train_step": 21656, "reward": 2.1, "steps": 201, "achievements": ["collect_sapling", "place_plant", "wake_up"], "died": true, "ending": ["zombie close"]}
+{"train_step": 21744, "reward": 0.1, "steps": 157, "achievements": ["wake_up"], "died": true, "ending": ["zombie close"]}
+{"train_step": 22336, "reward": 2.1, "steps": 154, "achievements": ["collect_sapling", "place_plant", "wake_up"], "died": true, "ending": ["unclear"]}
+{"train_step": 22448, "reward": 2.1, "steps": 142, "achievements": ["collect_sapling", "place_plant", "wake_up"], "died": true, "ending": ["zombie close", "was asleep"]}
+{"train_step": 22608, "reward": 3.1, "steps": 165, "achievements": ["collect_drink", "collect_sapling", "place_plant", "wake_up"], "died": true, "ending": ["zombie close"]}
+{"train_step": 22680, "reward": 0.1, "steps": 43, "achievements": ["collect_sapling"], "died": true, "ending": ["zombie close"]}
+{"train_step": 22704, "reward": 1.1, "steps": 162, "achievements": ["collect_drink", "wake_up"], "died": true, "ending": ["zombie close", "was asleep"]}
+{"train_step": 22744, "reward": 0.1, "steps": 162, "achievements": ["wake_up"], "died": true, "ending": ["zombie close"]}
+{"train_step": 23096, "reward": 0.1, "steps": 180, "achievements": ["wake_up"], "died": true, "ending": ["zombie close", "was asleep"]}
+{"train_step": 23224, "reward": 2.1, "steps": 185, "achievements": ["collect_sapling", "place_plant", "wake_up"], "died": true, "ending": ["zombie close"]}
+{"train_step": 23280, "reward": 1.1, "steps": 225, "achievements": ["collect_wood", "wake_up"], "died": true, "ending": ["no water", "zombie close"]}
+{"train_step": 23560, "reward": 2.1, "steps": 139, "achievements": ["collect_sapling", "place_plant", "wake_up"], "died": true, "ending": ["zombie close"]}
+{"train_step": 23952, "reward": 2.1, "steps": 151, "achievements": ["collect_sapling", "place_plant", "wake_up"], "died": true, "ending": ["zombie close", "was asleep"]}
+{"train_step": 24032, "reward": 2.1, "steps": 166, "achievements": ["collect_sapling", "place_plant", "wake_up"], "died": true, "ending": ["zombie close"]}
+{"train_step": 24208, "reward": 2.1, "steps": 191, "achievements": ["collect_sapling", "place_plant", "wake_up"], "died": true, "ending": ["zombie close", "arrow close"]}
+{"train_step": 24360, "reward": -0.9, "steps": 51, "achievements": [], "died": true, "ending": ["was asleep"]}
+{"train_step": 24504, "reward": 0.1, "steps": 176, "achievements": ["wake_up"], "died": true, "ending": ["zombie close", "skeleton close"]}
+{"train_step": 24688, "reward": 2.1, "steps": 141, "achievements": ["collect_sapling", "place_plant", "wake_up"], "died": true, "ending": ["zombie close", "was asleep"]}
+{"train_step": 24752, "reward": 2.1, "steps": 191, "achievements": ["collect_sapling", "place_plant", "wake_up"], "died": true, "ending": ["zombie close"]}
+{"train_step": 25376, "reward": 0.1, "steps": 168, "achievements": ["wake_up"], "died": true, "ending": ["zombie close", "was asleep"]}
+{"train_step": 25456, "reward": 0.1, "steps": 272, "achievements": ["wake_up"], "died": true, "ending": ["no food", "no water", "zombie close"]}
+{"train_step": 25496, "reward": 3.1, "steps": 161, "achievements": ["collect_sapling", "collect_wood", "place_plant", "wake_up"], "died": true, "ending": ["zombie close"]}
+{"train_step": 25984, "reward": 3.1, "steps": 203, "achievements": ["collect_sapling", "collect_wood", "place_plant", "wake_up"], "died": true, "ending": ["zombie close"]}
+{"train_step": 25992, "reward": 0.1, "steps": 77, "achievements": ["wake_up"], "died": true, "ending": ["unclear"]}
+{"train_step": 26016, "reward": 5.1, "steps": 426, "achievements": ["collect_drink", "collect_sapling", "collect_wood", "place_plant", "place_table", "wake_up"], "died": true, "ending": ["no food"]}
+{"train_step": 26152, "reward": 3.1, "steps": 183, "achievements": ["collect_sapling", "collect_wood", "place_plant", "wake_up"], "died": true, "ending": ["zombie close", "was asleep"]}
+{"train_step": 26592, "reward": 0.1, "steps": 230, "achievements": ["wake_up"], "died": true, "ending": ["no water", "zombie close"]}
+{"train_step": 26656, "reward": 2.1, "steps": 150, "achievements": ["collect_sapling", "place_plant", "wake_up"], "died": true, "ending": ["zombie close"]}
+{"train_step": 27112, "reward": 0.1, "steps": 141, "achievements": ["wake_up"], "died": true, "ending": ["zombie close", "was asleep"]}
+{"train_step": 27224, "reward": 0.1, "steps": 216, "achievements": ["wake_up"], "died": true, "ending": ["no water", "zombie close", "was asleep"]}
+{"train_step": 27360, "reward": 0.1, "steps": 171, "achievements": ["wake_up"], "died": true, "ending": ["zombie close", "arrow close"]}
+{"train_step": 27368, "reward": 2.1, "steps": 169, "achievements": ["collect_sapling", "place_plant", "wake_up"], "died": true, "ending": ["zombie close"]}
+{"train_step": 27392, "reward": 2.1, "steps": 155, "achievements": ["collect_sapling", "place_plant", "wake_up"], "died": true, "ending": ["zombie close", "was asleep"]}
+{"train_step": 27880, "reward": 2.1, "steps": 82, "achievements": ["collect_sapling", "place_plant", "wake_up"], "died": true, "ending": ["was asleep"]}
+{"train_step": 27960, "reward": 3.1, "steps": 432, "achievements": ["collect_drink", "collect_sapling", "place_plant", "wake_up"], "died": true, "ending": ["no food", "no water", "zombie close", "was asleep"]}
+{"train_step": 27976, "reward": 1.1, "steps": 173, "achievements": ["collect_drink", "wake_up"], "died": true, "ending": ["zombie close", "was asleep"]}
+{"train_step": 28416, "reward": 3.1, "steps": 163, "achievements": ["collect_drink", "collect_sapling", "place_plant", "wake_up"], "died": true, "ending": ["zombie close", "was asleep"]}
+{"train_step": 28440, "reward": 2.1, "steps": 134, "achievements": ["collect_sapling", "place_plant", "wake_up"], "died": true, "ending": ["zombie close", "was asleep"]}
+{"train_step": 28576, "reward": 2.1, "steps": 152, "achievements": ["collect_sapling", "place_plant", "wake_up"], "died": true, "ending": ["zombie close", "was asleep"]}
+{"train_step": 28728, "reward": 3.1, "steps": 167, "achievements": ["collect_sapling", "collect_wood", "place_plant", "wake_up"], "died": true, "ending": ["zombie close", "was asleep"]}
+{"train_step": 28736, "reward": 4.1, "steps": 260, "achievements": ["collect_drink", "collect_wood", "make_wood_sword", "place_table", "wake_up"], "died": true, "ending": ["no food", "zombie close", "was asleep"]}
+{"train_step": 29008, "reward": 2.1, "steps": 141, "achievements": ["collect_sapling", "place_plant", "wake_up"], "died": true, "ending": ["zombie close", "was asleep"]}
+{"train_step": 29120, "reward": 0.1, "steps": 143, "achievements": ["wake_up"], "died": true, "ending": ["zombie close", "was asleep"]}
+{"train_step": 29336, "reward": 3.1, "steps": 172, "achievements": ["collect_sapling", "collect_wood", "place_plant", "wake_up"], "died": true, "ending": ["zombie close"]}
+{"train_step": 29712, "reward": 2.1, "steps": 142, "achievements": ["collect_sapling", "place_plant", "wake_up"], "died": true, "ending": ["zombie close"]}
+{"train_step": 29768, "reward": 2.1, "steps": 166, "achievements": ["collect_sapling", "place_plant", "wake_up"], "died": true, "ending": ["zombie close", "was asleep"]}
+{"train_step": 29840, "reward": 2.1, "steps": 178, "achievements": ["collect_sapling", "place_plant", "wake_up"], "died": true, "ending": ["zombie close", "was asleep"]}
+{"train_step": 29856, "reward": 1.1, "steps": 141, "achievements": ["collect_wood", "wake_up"], "died": true, "ending": ["zombie close", "was asleep"]}
+{"train_step": 29896, "reward": 2.1, "steps": 145, "achievements": ["collect_sapling", "place_plant", "wake_up"], "died": true, "ending": ["zombie close"]}
+{"train_step": 30520, "reward": 3.1, "steps": 189, "achievements": ["collect_sapling", "collect_wood", "place_plant", "wake_up"], "died": true, "ending": ["zombie close"]}
+{"train_step": 30664, "reward": 2.1, "steps": 166, "achievements": ["collect_sapling", "place_plant", "wake_up"], "died": true, "ending": ["unclear"]}
+{"train_step": 30680, "reward": 4.1, "steps": 195, "achievements": ["collect_sapling", "collect_wood", "place_plant", "place_table", "wake_up"], "died": true, "ending": ["zombie close"]}
+{"train_step": 30856, "reward": 0.1, "steps": 143, "achievements": ["wake_up"], "died": true, "ending": ["zombie close"]}
+{"train_step": 31192, "reward": 1.1, "steps": 162, "achievements": ["collect_wood", "wake_up"], "died": true, "ending": ["zombie close", "arrow close"]}
+{"train_step": 31272, "reward": 2.1, "steps": 179, "achievements": ["collect_sapling", "place_plant", "wake_up"], "died": true, "ending": ["zombie close", "was asleep"]}
+{"train_step": 31296, "reward": 2.1, "steps": 180, "achievements": ["collect_sapling", "place_plant", "wake_up"], "died": true, "ending": ["zombie close", "was asleep"]}
+{"train_step": 31376, "reward": 1.1, "steps": 65, "achievements": ["collect_sapling", "place_plant"], "died": true, "ending": ["zombie close"]}
+{"train_step": 31712, "reward": 3.1, "steps": 243, "achievements": ["collect_drink", "collect_sapling", "place_plant", "wake_up"], "died": true, "ending": ["zombie close", "was asleep"]}
+{"train_step": 31848, "reward": 2.1, "steps": 146, "achievements": ["collect_sapling", "place_plant", "wake_up"], "died": true, "ending": ["zombie close", "was asleep"]}
+{"train_step": 32184, "reward": 1.1, "steps": 190, "achievements": ["collect_wood", "wake_up"], "died": true, "ending": ["zombie close", "was asleep"]}
+{"train_step": 32344, "reward": 2.1, "steps": 228, "achievements": ["collect_sapling", "place_plant", "wake_up"], "died": true, "ending": ["no water", "zombie close", "was asleep"]}
+{"train_step": 32448, "reward": 1.1, "steps": 147, "achievements": ["eat_cow", "wake_up"], "died": true, "ending": ["zombie close", "arrow close"]}
+{"train_step": 32496, "reward": 0.1, "steps": 140, "achievements": ["wake_up"], "died": true, "ending": ["zombie close"]}
+{"train_step": 32568, "reward": 2.1, "steps": 159, "achievements": ["collect_sapling", "place_plant", "wake_up"], "died": true, "ending": ["zombie close", "was asleep"]}
+{"train_step": 32624, "reward": 3.1, "steps": 179, "achievements": ["collect_sapling", "collect_wood", "place_plant", "wake_up"], "died": true, "ending": ["zombie close"]}
+{"train_step": 32712, "reward": 2.1, "steps": 108, "achievements": ["collect_sapling", "place_plant", "wake_up"], "died": true, "ending": ["unclear"]}
+{"train_step": 33264, "reward": 1.1, "steps": 194, "achievements": ["collect_wood", "wake_up"], "died": true, "ending": ["zombie close"]}
+{"train_step": 33616, "reward": 2.1, "steps": 159, "achievements": ["collect_sapling", "place_plant", "wake_up"], "died": true, "ending": ["zombie close"]}
+{"train_step": 33632, "reward": 2.1, "steps": 148, "achievements": ["collect_sapling", "place_plant", "wake_up"], "died": true, "ending": ["zombie close"]}
+{"train_step": 33784, "reward": 1.1, "steps": 200, "achievements": ["collect_sapling", "place_plant", "wake_up"], "died": true, "ending": ["zombie close"]}
+{"train_step": 33848, "reward": 3.1, "steps": 160, "achievements": ["collect_sapling", "collect_wood", "place_plant", "wake_up"], "died": true, "ending": ["zombie close", "skeleton close", "was asleep"]}
+{"train_step": 34040, "reward": 3.1, "steps": 177, "achievements": ["collect_sapling", "collect_wood", "place_plant", "wake_up"], "died": true, "ending": ["zombie close"]}
+{"train_step": 34224, "reward": 2.1, "steps": 216, "achievements": ["collect_sapling", "place_plant", "wake_up"], "died": true, "ending": ["no water", "zombie close", "was asleep"]}
+{"train_step": 34368, "reward": 1.1, "steps": 207, "achievements": ["collect_wood", "wake_up"], "died": true, "ending": ["no water", "zombie close"]}
+{"train_step": 34792, "reward": 0.1, "steps": 145, "achievements": ["wake_up"], "died": true, "ending": ["zombie close", "arrow close", "was asleep"]}
+{"train_step": 34968, "reward": 1.1, "steps": 169, "achievements": ["collect_drink", "wake_up"], "died": true, "ending": ["zombie close"]}
+{"train_step": 35024, "reward": 3.1, "steps": 147, "achievements": ["collect_sapling", "collect_wood", "place_plant", "wake_up"], "died": true, "ending": ["zombie close", "was asleep"]}
+{"train_step": 35040, "reward": 1.1, "steps": 157, "achievements": ["collect_sapling", "place_plant", "wake_up"], "died": true, "ending": ["zombie close"]}
+{"train_step": 35168, "reward": 2.1, "steps": 141, "achievements": ["collect_sapling", "place_plant", "wake_up"], "died": true, "ending": ["zombie close", "was asleep"]}
+{"train_step": 35176, "reward": 2.1, "steps": 239, "achievements": ["collect_sapling", "place_plant", "wake_up"], "died": true, "ending": ["no water", "zombie close"]}
+{"train_step": 35472, "reward": 0.1, "steps": 37, "achievements": ["collect_sapling"], "died": true, "ending": ["zombie close", "was asleep"]}
+{"train_step": 35504, "reward": 2.1, "steps": 142, "achievements": ["collect_sapling", "place_plant", "wake_up"], "died": true, "ending": ["zombie close", "was asleep"]}
+{"train_step": 35776, "reward": 4.1, "steps": 194, "achievements": ["collect_drink", "collect_sapling", "collect_wood", "place_plant", "wake_up"], "died": true, "ending": ["zombie close", "was asleep"]}
+{"train_step": 36104, "reward": 0.1, "steps": 135, "achievements": ["wake_up"], "died": true, "ending": ["zombie close", "was asleep"]}
+{"train_step": 36144, "reward": 0.1, "steps": 80, "achievements": ["wake_up"], "died": true, "ending": ["skeleton close", "arrow close"]}
+{"train_step": 36248, "reward": 2.1, "steps": 151, "achievements": ["collect_sapling", "place_plant", "wake_up"], "died": true, "ending": ["zombie close"]}
+{"train_step": 36280, "reward": 2.1, "steps": 186, "achievements": ["collect_sapling", "place_plant", "wake_up"], "died": true, "ending": ["zombie close"]}
+{"train_step": 36448, "reward": 1.1, "steps": 84, "achievements": ["collect_sapling", "place_plant"], "died": true, "ending": ["was asleep"]}
+{"train_step": 36488, "reward": 0.1, "steps": 165, "achievements": ["wake_up"], "died": true, "ending": ["zombie close"]}
+{"train_step": 36784, "reward": 2.1, "steps": 164, "achievements": ["collect_sapling", "place_plant", "wake_up"], "died": true, "ending": ["zombie close"]}
+{"train_step": 37112, "reward": 0.1, "steps": 121, "achievements": ["wake_up"], "died": true, "ending": ["was asleep"]}
+{"train_step": 37312, "reward": 5.1, "steps": 293, "achievements": ["collect_sapling", "collect_wood", "make_wood_sword", "place_plant", "place_table", "wake_up"], "died": true, "ending": ["no food", "no water", "zombie close"]}
+{"train_step": 37416, "reward": 3.1, "steps": 146, "achievements": ["collect_sapling", "collect_wood", "place_plant", "wake_up"], "died": true, "ending": ["zombie close", "was asleep"]}
+{"train_step": 37600, "reward": 0.1, "steps": 187, "achievements": ["wake_up"], "died": true, "ending": ["zombie close"]}
+{"train_step": 37648, "reward": 2.1, "steps": 171, "achievements": ["collect_sapling", "place_plant", "wake_up"], "died": true, "ending": ["zombie close"]}
+{"train_step": 37728, "reward": 1.1, "steps": 155, "achievements": ["collect_sapling", "wake_up"], "died": true, "ending": ["zombie close"]}
+{"train_step": 37768, "reward": 2.1, "steps": 165, "achievements": ["collect_sapling", "place_plant", "wake_up"], "died": true, "ending": ["zombie close"]}
+{"train_step": 38008, "reward": 2.1, "steps": 153, "achievements": ["collect_sapling", "place_plant", "wake_up"], "died": true, "ending": ["zombie close"]}
+{"train_step": 38336, "reward": 2.1, "steps": 153, "achievements": ["collect_sapling", "place_plant", "wake_up"], "died": true, "ending": ["zombie close"]}
+{"train_step": 38752, "reward": 0.1, "steps": 180, "achievements": ["wake_up"], "died": true, "ending": ["zombie close", "was asleep"]}
+{"train_step": 38760, "reward": 2.1, "steps": 145, "achievements": ["collect_sapling", "place_plant", "wake_up"], "died": true, "ending": ["zombie close"]}
+{"train_step": 38800, "reward": 4.1, "steps": 173, "achievements": ["collect_sapling", "collect_wood", "place_plant", "place_table", "wake_up"], "died": true, "ending": ["zombie close"]}
+{"train_step": 38976, "reward": 2.1, "steps": 156, "achievements": ["collect_sapling", "place_plant", "wake_up"], "died": true, "ending": ["zombie close", "was asleep"]}
+{"train_step": 39048, "reward": 2.1, "steps": 175, "achievements": ["collect_sapling", "place_plant", "wake_up"], "died": true, "ending": ["zombie close"]}
+{"train_step": 39104, "reward": 2.1, "steps": 137, "achievements": ["collect_sapling", "place_plant", "wake_up"], "died": true, "ending": ["zombie close"]}
+{"train_step": 39128, "reward": 0.1, "steps": 170, "achievements": ["wake_up"], "died": true, "ending": ["zombie close", "arrow close"]}
+{"train_step": 39424, "reward": -0.9, "steps": 56, "achievements": [], "died": true, "ending": ["zombie close"]}
+{"train_step": 39512, "reward": 2.1, "steps": 147, "achievements": ["collect_sapling", "place_plant", "wake_up"], "died": true, "ending": ["zombie close", "was asleep"]}
+{"train_step": 39904, "reward": 3.1, "steps": 138, "achievements": ["collect_sapling", "collect_wood", "place_plant", "wake_up"], "died": true, "ending": ["zombie close", "was asleep"]}
+{"train_step": 39992, "reward": 2.1, "steps": 155, "achievements": ["collect_sapling", "place_plant", "wake_up"], "died": true, "ending": ["zombie close", "was asleep"]}
+{"train_step": 40288, "reward": 2.1, "steps": 191, "achievements": ["collect_sapling", "place_plant", "wake_up"], "died": true, "ending": ["zombie close", "was asleep"]}
+{"train_step": 40416, "reward": 2.1, "steps": 161, "achievements": ["collect_sapling", "place_plant", "wake_up"], "died": true, "ending": ["zombie close"]}
+{"train_step": 40584, "reward": 3.1, "steps": 145, "achievements": ["collect_drink", "collect_sapling", "place_plant", "wake_up"], "died": true, "ending": ["unclear"]}
+{"train_step": 40760, "reward": 2.1, "steps": 207, "achievements": ["collect_sapling", "place_plant", "wake_up"], "died": true, "ending": ["no water", "zombie close"]}
+{"train_step": 40976, "reward": 3.1, "steps": 183, "achievements": ["collect_sapling", "collect_wood", "place_plant", "wake_up"], "died": true, "ending": ["zombie close", "was asleep"]}
+{"train_step": 41000, "reward": 2.1, "steps": 73, "achievements": ["collect_sapling", "place_plant", "wake_up"], "died": true, "ending": ["skeleton close"]}
+{"train_step": 41144, "reward": 0.1, "steps": 144, "achievements": ["wake_up"], "died": true, "ending": ["zombie close", "arrow close", "was asleep"]}
+{"train_step": 41160, "reward": 0.1, "steps": 157, "achievements": ["wake_up"], "died": true, "ending": ["zombie close", "was asleep"]}
+{"train_step": 41576, "reward": 2.1, "steps": 161, "achievements": ["collect_sapling", "place_plant", "wake_up"], "died": true, "ending": ["zombie close"]}
+{"train_step": 41832, "reward": 3.1, "steps": 156, "achievements": ["collect_sapling", "collect_wood", "place_plant", "wake_up"], "died": true, "ending": ["zombie close", "was asleep"]}
+{"train_step": 42088, "reward": 0.1, "steps": 136, "achievements": ["wake_up"], "died": true, "ending": ["zombie close"]}
+{"train_step": 42344, "reward": 2.1, "steps": 198, "achievements": ["collect_sapling", "place_plant", "wake_up"], "died": true, "ending": ["zombie close", "was asleep"]}
+{"train_step": 42400, "reward": 6.1, "steps": 419, "achievements": ["collect_drink", "collect_sapling", "collect_wood", "make_wood_pickaxe", "place_plant", "place_table", "wake_up"], "died": true, "ending": ["no food"]}
+{"train_step": 42480, "reward": 0.1, "steps": 167, "achievements": ["wake_up"], "died": true, "ending": ["zombie close"]}
+{"train_step": 42840, "reward": 2.1, "steps": 233, "achievements": ["collect_sapling", "place_plant", "wake_up"], "died": true, "ending": ["no water", "zombie close"]}
+{"train_step": 42848, "reward": 3.1, "steps": 159, "achievements": ["collect_sapling", "collect_wood", "place_plant", "wake_up"], "died": true, "ending": ["zombie close"]}
+{"train_step": 43128, "reward": 0.1, "steps": 162, "achievements": ["wake_up"], "died": true, "ending": ["zombie close"]}
+{"train_step": 43320, "reward": 2.1, "steps": 154, "achievements": ["collect_sapling", "place_plant", "wake_up"], "died": true, "ending": ["zombie close", "was asleep"]}
+{"train_step": 43688, "reward": 2.1, "steps": 161, "achievements": ["collect_sapling", "place_plant", "wake_up"], "died": true, "ending": ["zombie close"]}
+{"train_step": 43720, "reward": 1.1, "steps": 155, "achievements": ["collect_drink", "wake_up"], "died": true, "ending": ["zombie close"]}
+{"train_step": 43952, "reward": 3.1, "steps": 201, "achievements": ["collect_sapling", "collect_wood", "place_plant", "wake_up"], "died": true, "ending": ["no water", "zombie close"]}
+{"train_step": 44008, "reward": 3.1, "steps": 146, "achievements": ["collect_sapling", "collect_wood", "place_plant", "wake_up"], "died": true, "ending": ["zombie close", "was asleep"]}
+{"train_step": 44024, "reward": 3.1, "steps": 147, "achievements": ["collect_sapling", "collect_wood", "place_plant", "wake_up"], "died": true, "ending": ["zombie close"]}
+{"train_step": 44536, "reward": 3.1, "steps": 422, "achievements": ["collect_drink", "collect_sapling", "place_plant", "wake_up"], "died": true, "ending": ["no food", "no water"]}
+{"train_step": 44784, "reward": 0.1, "steps": 137, "achievements": ["wake_up"], "died": true, "ending": ["zombie close", "was asleep"]}
+{"train_step": 44784, "reward": 2.1, "steps": 207, "achievements": ["collect_drink", "collect_sapling", "wake_up"], "died": true, "ending": ["zombie close"]}
+{"train_step": 45128, "reward": 3.1, "steps": 226, "achievements": ["collect_sapling", "collect_wood", "place_plant", "wake_up"], "died": true, "ending": ["no water", "zombie close", "was asleep"]}
+{"train_step": 45408, "reward": 3.1, "steps": 173, "achievements": ["collect_drink", "collect_sapling", "place_plant", "wake_up"], "died": true, "ending": ["zombie close"]}
+{"train_step": 45456, "reward": 2.1, "steps": 181, "achievements": ["collect_sapling", "place_plant", "wake_up"], "died": true, "ending": ["zombie close", "arrow close"]}
+{"train_step": 45552, "reward": 1.1, "steps": 200, "achievements": ["collect_drink", "wake_up"], "died": true, "ending": ["zombie close", "was asleep"]}
+{"train_step": 45816, "reward": 3.1, "steps": 262, "achievements": ["collect_sapling", "collect_wood", "place_plant", "wake_up"], "died": true, "ending": ["no food", "no water"]}
+{"train_step": 45888, "reward": 2.1, "steps": 169, "achievements": ["collect_sapling", "place_plant", "wake_up"], "died": true, "ending": ["zombie close", "was asleep"]}
+{"train_step": 45952, "reward": -0.9, "steps": 68, "achievements": [], "died": true, "ending": ["unclear"]}
+{"train_step": 46032, "reward": 3.1, "steps": 156, "achievements": ["collect_sapling", "collect_wood", "place_plant", "wake_up"], "died": true, "ending": ["zombie close", "skeleton close", "arrow close"]}
+{"train_step": 46096, "reward": 2.1, "steps": 164, "achievements": ["collect_sapling", "place_plant", "wake_up"], "died": true, "ending": ["zombie close", "was asleep"]}
+{"train_step": 46200, "reward": 0.1, "steps": 134, "achievements": ["wake_up"], "died": true, "ending": ["zombie close"]}
+{"train_step": 46816, "reward": 2.1, "steps": 158, "achievements": ["collect_sapling", "place_plant", "wake_up"], "died": true, "ending": ["zombie close"]}
+{"train_step": 47208, "reward": 1.1, "steps": 147, "achievements": ["collect_drink", "wake_up"], "died": true, "ending": ["zombie close", "was asleep"]}
+{"train_step": 47264, "reward": 3.1, "steps": 164, "achievements": ["collect_sapling", "collect_wood", "place_plant", "wake_up"], "died": true, "ending": ["zombie close", "was asleep"]}
+{"train_step": 47328, "reward": 2.1, "steps": 234, "achievements": ["collect_sapling", "place_plant", "wake_up"], "died": true, "ending": ["no water", "zombie close", "arrow close"]}
+{"train_step": 47392, "reward": 1.1, "steps": 197, "achievements": ["collect_wood", "place_table", "wake_up"], "died": true, "ending": ["zombie close", "skeleton close"]}
+{"train_step": 47472, "reward": 2.1, "steps": 159, "achievements": ["collect_sapling", "place_plant", "wake_up"], "died": true, "ending": ["zombie close", "was asleep"]}
+{"train_step": 47480, "reward": 0.1, "steps": 173, "achievements": ["wake_up"], "died": true, "ending": ["zombie close", "skeleton close", "arrow close", "was asleep"]}
+{"train_step": 47512, "reward": 1.1, "steps": 203, "achievements": ["collect_wood", "wake_up"], "died": true, "ending": ["zombie close"]}
+{"train_step": 48168, "reward": 2.1, "steps": 169, "achievements": ["collect_sapling", "place_plant", "wake_up"], "died": true, "ending": ["zombie close"]}
+{"train_step": 48424, "reward": 2.1, "steps": 152, "achievements": ["collect_sapling", "place_plant", "wake_up"], "died": true, "ending": ["zombie close"]}
+{"train_step": 48600, "reward": 0.1, "steps": 151, "achievements": ["wake_up"], "died": true, "ending": ["was asleep"]}
+{"train_step": 48616, "reward": 3.1, "steps": 169, "achievements": ["collect_sapling", "collect_wood", "place_plant", "wake_up"], "died": true, "ending": ["zombie close"]}
+{"train_step": 48856, "reward": 4.1, "steps": 191, "achievements": ["collect_sapling", "collect_wood", "place_plant", "place_table", "wake_up"], "died": true, "ending": ["zombie close"]}
+{"train_step": 48864, "reward": 3.1, "steps": 173, "achievements": ["collect_sapling", "collect_wood", "place_plant", "wake_up"], "died": true, "ending": ["zombie close", "was asleep"]}
+{"train_step": 48936, "reward": 1.1, "steps": 183, "achievements": ["collect_wood", "wake_up"], "died": true, "ending": ["zombie close"]}
+{"train_step": 49112, "reward": 1.1, "steps": 200, "achievements": ["collect_sapling", "wake_up"], "died": true, "ending": ["zombie close"]}
+{"train_step": 49536, "reward": 2.1, "steps": 171, "achievements": ["collect_sapling", "place_plant", "wake_up"], "died": true, "ending": ["zombie close", "was asleep"]}
+{"train_step": 50024, "reward": 3.1, "steps": 145, "achievements": ["collect_drink", "collect_sapling", "place_plant", "wake_up"], "died": true, "ending": ["zombie close"]}
+{"train_step": 50064, "reward": 1.1, "steps": 181, "achievements": ["collect_drink", "wake_up"], "died": true, "ending": ["zombie close"]}
+{"train_step": 50184, "reward": 4.1, "steps": 220, "achievements": ["collect_sapling", "collect_wood", "place_plant", "place_table", "wake_up"], "died": true, "ending": ["no water", "zombie close"]}
+{"train_step": 50280, "reward": 2.1, "steps": 210, "achievements": ["collect_sapling", "place_plant", "wake_up"], "died": true, "ending": ["no water", "zombie close"]}
+{"train_step": 50288, "reward": 2.1, "steps": 147, "achievements": ["collect_sapling", "place_plant", "wake_up"], "died": true, "ending": ["zombie close", "was asleep"]}
+{"train_step": 50296, "reward": 1.1, "steps": 180, "achievements": ["collect_sapling", "wake_up"], "died": true, "ending": ["zombie close", "was asleep"]}
+{"train_step": 50400, "reward": 2.1, "steps": 183, "achievements": ["collect_sapling", "place_plant", "wake_up"], "died": true, "ending": ["zombie close"]}
+{"train_step": 51152, "reward": 2.1, "steps": 202, "achievements": ["collect_sapling", "place_plant", "wake_up"], "died": true, "ending": ["zombie close", "was asleep"]}
+{"train_step": 51288, "reward": 2.1, "steps": 153, "achievements": ["collect_sapling", "place_plant", "wake_up"], "died": true, "ending": ["zombie close", "was asleep"]}
+{"train_step": 51304, "reward": 0.1, "steps": 140, "achievements": ["wake_up"], "died": true, "ending": ["zombie close"]}
+{"train_step": 51344, "reward": 2.1, "steps": 165, "achievements": ["collect_wood", "place_table", "wake_up"], "died": true, "ending": ["zombie close"]}
+{"train_step": 51616, "reward": 2.1, "steps": 166, "achievements": ["collect_sapling", "place_plant", "wake_up"], "died": true, "ending": ["was asleep"]}
+{"train_step": 51712, "reward": 2.1, "steps": 164, "achievements": ["collect_sapling", "place_plant", "wake_up"], "died": true, "ending": ["zombie close", "was asleep"]}
+{"train_step": 51768, "reward": 3.1, "steps": 184, "achievements": ["collect_drink", "collect_sapling", "place_plant", "wake_up"], "died": true, "ending": ["zombie close", "was asleep"]}
+{"train_step": 52120, "reward": 2.1, "steps": 230, "achievements": ["collect_sapling", "place_plant", "wake_up"], "died": true, "ending": ["no water", "zombie close", "was asleep"]}
+{"train_step": 52376, "reward": 2.1, "steps": 129, "achievements": ["collect_sapling", "place_plant", "wake_up"], "died": true, "ending": ["unclear"]}
+{"train_step": 52424, "reward": 4.1, "steps": 140, "achievements": ["collect_sapling", "collect_wood", "place_plant", "place_table", "wake_up"], "died": true, "ending": ["zombie close", "was asleep"]}
+{"train_step": 52952, "reward": 4.1, "steps": 155, "achievements": ["collect_sapling", "collect_wood", "place_plant", "place_table", "wake_up"], "died": true, "ending": ["zombie close", "was asleep"]}
+{"train_step": 52984, "reward": 2.1, "steps": 212, "achievements": ["collect_sapling", "place_plant", "wake_up"], "died": true, "ending": ["zombie close"]}
+{"train_step": 53000, "reward": 0.1, "steps": 173, "achievements": ["wake_up"], "died": true, "ending": ["zombie close"]}
+{"train_step": 53168, "reward": 3.1, "steps": 175, "achievements": ["collect_drink", "collect_sapling", "place_plant", "wake_up"], "died": true, "ending": ["zombie close"]}
+{"train_step": 53176, "reward": 4.1, "steps": 253, "achievements": ["collect_sapling", "collect_wood", "place_plant", "place_table", "wake_up"], "died": true, "ending": ["no food", "no water"]}
+{"train_step": 53616, "reward": 2.1, "steps": 187, "achievements": ["collect_sapling", "place_plant", "wake_up"], "died": true, "ending": ["zombie close"]}
+{"train_step": 53680, "reward": 1.1, "steps": 157, "achievements": ["collect_drink", "wake_up"], "died": true, "ending": ["zombie close", "was asleep"]}
+{"train_step": 54208, "reward": 3.1, "steps": 229, "achievements": ["collect_drink", "collect_sapling", "place_plant", "wake_up"], "died": true, "ending": ["zombie close"]}
+{"train_step": 54248, "reward": 2.1, "steps": 162, "achievements": ["collect_wood", "place_table", "wake_up"], "died": true, "ending": ["zombie close", "was asleep"]}
+{"train_step": 54352, "reward": 2.1, "steps": 148, "achievements": ["collect_sapling", "place_plant", "wake_up"], "died": true, "ending": ["zombie close"]}
+{"train_step": 54496, "reward": 3.1, "steps": 165, "achievements": ["collect_sapling", "collect_wood", "place_plant", "wake_up"], "died": true, "ending": ["zombie close", "arrow close"]}
+{"train_step": 54504, "reward": 2.1, "steps": 190, "achievements": ["collect_sapling", "place_plant", "wake_up"], "died": true, "ending": ["zombie close"]}
+{"train_step": 54768, "reward": 0.1, "steps": 144, "achievements": ["wake_up"], "died": true, "ending": ["zombie close", "was asleep"]}
+{"train_step": 54784, "reward": 1.1, "steps": 223, "achievements": ["collect_drink", "wake_up"], "died": true, "ending": ["zombie close"]}
+{"train_step": 55104, "reward": 2.1, "steps": 178, "achievements": ["collect_sapling", "place_plant", "wake_up"], "died": true, "ending": ["zombie close"]}
+{"train_step": 55608, "reward": 3.1, "steps": 170, "achievements": ["collect_sapling", "collect_wood", "place_plant", "wake_up"], "died": true, "ending": ["zombie close", "was asleep"]}
+{"train_step": 55944, "reward": -0.9, "steps": 42, "achievements": [], "died": true, "ending": ["was asleep"]}
+{"train_step": 55984, "reward": 4.1, "steps": 186, "achievements": ["collect_drink", "collect_sapling", "collect_wood", "place_plant", "wake_up"], "died": true, "ending": ["zombie close"]}
+{"train_step": 56024, "reward": 1.1, "steps": 190, "achievements": ["collect_wood", "wake_up"], "died": true, "ending": ["zombie close"]}
+{"train_step": 56048, "reward": 2.1, "steps": 158, "achievements": ["collect_sapling", "place_plant", "wake_up"], "died": true, "ending": ["zombie close"]}
+{"train_step": 56176, "reward": 4.1, "steps": 176, "achievements": ["collect_drink", "collect_sapling", "collect_wood", "place_plant", "wake_up"], "died": true, "ending": ["zombie close"]}
+{"train_step": 56528, "reward": 1.1, "steps": 290, "achievements": ["collect_drink", "wake_up"], "died": true, "ending": ["no food", "zombie close"]}
+{"train_step": 56624, "reward": 1.1, "steps": 190, "achievements": ["collect_drink", "wake_up"], "died": true, "ending": ["zombie close", "arrow close"]}
+{"train_step": 57232, "reward": 1.1, "steps": 161, "achievements": ["collect_drink", "wake_up"], "died": true, "ending": ["zombie close"]}
+{"train_step": 57248, "reward": 4.1, "steps": 153, "achievements": ["collect_drink", "collect_sapling", "collect_wood", "place_plant", "wake_up"], "died": true, "ending": ["zombie close"]}
+{"train_step": 57296, "reward": 1.1, "steps": 164, "achievements": ["collect_wood", "wake_up"], "died": true, "ending": ["zombie close"]}
+{"train_step": 57336, "reward": 4.1, "steps": 373, "achievements": ["collect_sapling", "collect_wood", "place_plant", "place_table", "wake_up"], "died": true, "ending": ["no food", "no water"]}
+{"train_step": 57368, "reward": 3.1, "steps": 165, "achievements": ["collect_drink", "collect_sapling", "place_plant", "wake_up"], "died": true, "ending": ["zombie close", "was asleep"]}
+{"train_step": 57528, "reward": 5.1, "steps": 169, "achievements": ["collect_sapling", "collect_wood", "make_wood_sword", "place_plant", "place_table", "wake_up"], "died": true, "ending": ["zombie close"]}
+{"train_step": 57896, "reward": 1.1, "steps": 171, "achievements": ["collect_drink", "wake_up"], "died": true, "ending": ["zombie close"]}
+{"train_step": 57960, "reward": 3.1, "steps": 167, "achievements": ["collect_sapling", "collect_wood", "place_plant", "wake_up"], "died": true, "ending": ["zombie close"]}
+{"train_step": 58040, "reward": 0.1, "steps": 84, "achievements": ["collect_wood"], "died": true, "ending": ["skeleton close", "was asleep"]}
+{"train_step": 58472, "reward": 3.1, "steps": 118, "achievements": ["collect_sapling", "collect_wood", "place_plant", "wake_up"], "died": true, "ending": ["unclear"]}
+{"train_step": 58592, "reward": 0.1, "steps": 170, "achievements": ["wake_up"], "died": true, "ending": ["zombie close"]}
+{"train_step": 58600, "reward": 0.1, "steps": 163, "achievements": ["wake_up"], "died": true, "ending": ["zombie close"]}
+{"train_step": 58640, "reward": 0.1, "steps": 163, "achievements": ["wake_up"], "died": true, "ending": ["zombie close"]}
+{"train_step": 58864, "reward": 4.1, "steps": 202, "achievements": ["collect_drink", "collect_sapling", "collect_wood", "place_plant", "wake_up"], "died": true, "ending": ["zombie close"]}
+{"train_step": 59056, "reward": 1.1, "steps": 145, "achievements": ["collect_drink", "wake_up"], "died": true, "ending": ["zombie close"]}
+{"train_step": 59400, "reward": -0.9, "steps": 43, "achievements": [], "died": true, "ending": ["was asleep"]}
+{"train_step": 59440, "reward": 2.1, "steps": 185, "achievements": ["collect_sapling", "place_plant", "wake_up"], "died": true, "ending": ["zombie close", "was asleep"]}
+{"train_step": 59656, "reward": 2.1, "steps": 202, "achievements": ["collect_sapling", "place_plant", "wake_up"], "died": true, "ending": ["zombie close", "was asleep"]}
+{"train_step": 59760, "reward": 2.1, "steps": 146, "achievements": ["collect_sapling", "place_plant", "wake_up"], "died": true, "ending": ["zombie close", "was asleep"]}
+{"train_step": 59792, "reward": 3.1, "steps": 165, "achievements": ["collect_sapling", "collect_wood", "place_plant", "wake_up"], "died": true, "ending": ["zombie close"]}
+{"train_step": 59792, "reward": 2.1, "steps": 144, "achievements": ["collect_sapling", "collect_wood", "wake_up"], "died": true, "ending": ["zombie close"]}
+{"train_step": 60664, "reward": 2.1, "steps": 258, "achievements": ["collect_sapling", "place_plant", "wake_up"], "died": true, "ending": ["no food", "no water", "zombie close"]}
+{"train_step": 60744, "reward": 2.1, "steps": 168, "achievements": ["collect_sapling", "place_plant", "wake_up"], "died": true, "ending": ["zombie close"]}
+{"train_step": 60880, "reward": 0.1, "steps": 180, "achievements": ["wake_up"], "died": true, "ending": ["zombie close"]}
+{"train_step": 60880, "reward": 3.1, "steps": 252, "achievements": ["collect_drink", "collect_sapling", "place_plant", "wake_up"], "died": true, "ending": ["zombie close"]}
+{"train_step": 60952, "reward": 1.1, "steps": 149, "achievements": ["collect_wood", "wake_up"], "died": true, "ending": ["zombie close", "was asleep"]}
+{"train_step": 61184, "reward": 2.1, "steps": 174, "achievements": ["collect_sapling", "place_plant", "wake_up"], "died": true, "ending": ["zombie close"]}
+{"train_step": 61216, "reward": 1.1, "steps": 42, "achievements": ["collect_sapling", "place_plant"], "died": true, "ending": ["zombie close", "was asleep"]}
+{"train_step": 61304, "reward": 3.1, "steps": 189, "achievements": ["collect_drink", "collect_sapling", "place_plant", "wake_up"], "died": true, "ending": ["zombie close"]}
+{"train_step": 62032, "reward": 4.1, "steps": 171, "achievements": ["collect_sapling", "collect_wood", "place_plant", "place_table", "wake_up"], "died": true, "ending": ["zombie close"]}
+{"train_step": 62032, "reward": 2.1, "steps": 161, "achievements": ["collect_sapling", "collect_wood", "place_plant", "wake_up"], "died": true, "ending": ["zombie close", "was asleep"]}
+{"train_step": 62040, "reward": 1.1, "steps": 136, "achievements": ["collect_sapling", "place_plant", "wake_up"], "died": true, "ending": ["zombie close"]}
+{"train_step": 62576, "reward": 2.1, "steps": 212, "achievements": ["collect_sapling", "place_plant", "wake_up"], "died": true, "ending": ["no water", "zombie close"]}
+{"train_step": 62856, "reward": 3.1, "steps": 194, "achievements": ["collect_sapling", "collect_wood", "place_plant", "wake_up"], "died": true, "ending": ["zombie close"]}
+{"train_step": 62888, "reward": 2.1, "steps": 209, "achievements": ["collect_sapling", "place_plant", "wake_up"], "died": true, "ending": ["no water", "zombie close"]}
+{"train_step": 62960, "reward": 3.1, "steps": 413, "achievements": ["collect_drink", "collect_sapling", "place_plant", "wake_up"], "died": true, "ending": ["no food"]}
+{"train_step": 63072, "reward": 2.1, "steps": 236, "achievements": ["collect_sapling", "place_plant", "wake_up"], "died": true, "ending": ["no water", "zombie close", "was asleep"]}
+{"train_step": 63424, "reward": 0.1, "steps": 173, "achievements": ["wake_up"], "died": true, "ending": ["zombie close", "was asleep"]}
+{"train_step": 63616, "reward": 2.1, "steps": 198, "achievements": ["collect_sapling", "place_plant", "wake_up"], "died": true, "ending": ["unclear"]}
+{"train_step": 64088, "reward": 2.1, "steps": 257, "achievements": ["collect_sapling", "place_plant", "wake_up"], "died": true, "ending": ["no food", "no water", "zombie close"]}
+{"train_step": 64104, "reward": 2.1, "steps": 152, "achievements": ["collect_sapling", "place_plant", "wake_up"], "died": true, "ending": ["zombie close"]}
+{"train_step": 64112, "reward": 2.1, "steps": 157, "achievements": ["collect_sapling", "place_plant", "wake_up"], "died": true, "ending": ["zombie close"]}
+{"train_step": 64472, "reward": 0.1, "steps": 175, "achievements": ["wake_up"], "died": true, "ending": ["zombie close", "was asleep"]}
+{"train_step": 64576, "reward": 2.1, "steps": 144, "achievements": ["collect_sapling", "place_plant", "wake_up"], "died": true, "ending": ["zombie close", "was asleep"]}
+{"train_step": 64680, "reward": 3.1, "steps": 215, "achievements": ["collect_sapling", "collect_wood", "place_plant", "wake_up"], "died": true, "ending": ["no water", "zombie close", "was asleep"]}
+{"train_step": 64680, "reward": 2.1, "steps": 263, "achievements": ["collect_sapling", "place_plant", "wake_up"], "died": true, "ending": ["no food", "no water", "zombie close"]}
+{"train_step": 64816, "reward": 4.1, "steps": 150, "achievements": ["collect_sapling", "collect_wood", "place_plant", "place_table", "wake_up"], "died": true, "ending": ["zombie close"]}
+{"train_step": 65272, "reward": 2.1, "steps": 145, "achievements": ["collect_sapling", "place_plant", "wake_up"], "died": true, "ending": ["zombie close", "was asleep"]}
+{"train_step": 65352, "reward": 0.1, "steps": 67, "achievements": ["wake_up"], "died": true, "ending": ["skeleton close"]}
+{"train_step": 65488, "reward": 5.1, "steps": 175, "achievements": ["collect_drink", "collect_sapling", "collect_wood", "place_plant", "place_table", "wake_up"], "died": true, "ending": ["zombie close", "was asleep"]}
+{"train_step": 65512, "reward": 2.1, "steps": 176, "achievements": ["collect_sapling", "place_plant", "wake_up"], "died": true, "ending": ["zombie close", "was asleep"]}
