@@ -1,0 +1,7 @@
+crafter==1.8.3
+imageio==2.38.2
+numpy==2.4.6
+opensimplex==0.4.5.1
+pillow==13.0.0
+pygame==2.6.1
+ruamel.yaml==0.19.1
